@@ -1,0 +1,1 @@
+-r examples/euler/medication_sorting/requirements.txt
